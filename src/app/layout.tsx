@@ -94,8 +94,9 @@ const jsonLd = {
   email: siteConfig.email,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Sir Isaaks Walk",
+    streetAddress: siteConfig.addressStreet,
     addressLocality: siteConfig.addressLocality,
+    addressRegion: siteConfig.addressRegion,
     postalCode: siteConfig.addressPostalCode,
     addressCountry: siteConfig.addressCountry,
   },

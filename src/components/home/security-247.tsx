@@ -416,7 +416,7 @@ export function Security247Section() {
                     )}
                     <span className="relative inline-flex size-1.5 rounded-full bg-primary" />
                   </span>
-                  SOC · Colchester
+                  SOC · Dovercourt
                 </span>
                 <span className="font-mono text-[10px] tracking-[0.14em] text-muted-foreground">
                   {String(active + 1).padStart(2, "0")} / {String(COUNT).padStart(2, "0")}
